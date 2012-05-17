@@ -66,7 +66,7 @@ To use the WINRM_HTTPS connection type, follow the steps below:
 
 3. Create an HTTPS WinRM listener for the remote host using the certificate you've just found:
 
-        winrm create winrm/config/Listener?Address=* Transport=HTTPS @{Hostname="HOSTNAME"; CertificateThumbprint="THUMBPRINT"}
+        winrm create winrm/config/Listener?Address=*+Transport=HTTPS @{Hostname="HOSTNAME"; CertificateThumbprint="THUMBPRINT"}
 
 Full config after these steps, as produced by `winrm g winrm/config`:
 
