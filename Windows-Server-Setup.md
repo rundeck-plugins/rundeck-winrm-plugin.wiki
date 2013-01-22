@@ -16,18 +16,18 @@ todo: need to allowunencrypted, auth basic, etc?
 
 ## winrm longer config
 
-1. On the remote host, as the Administrator user, open a Command Prompt and follow the steps below.
+1. On the remote host, as the Administrator user, open a PowerShell ISE as Administrator and follow the steps below.
 2. Configure WinRM to allow basic authentication:
 
-        winrm set winrm/config/service/Auth @{Basic="true"}
+        winrm set winrm/config/service/Auth '@{Basic="true"}'
 
 3. Configure WinRM to allow unencrypted SOAP messages:
  
-        winrm set winrm/config/service @{AllowUnencrypted="true"}
+        winrm set winrm/config/service '@{AllowUnencrypted="true"}'
 
 4. Configure WinRM to provide enough memory to the commands that you are going to run, e.g. 1024 MB:
 
-        winrm set winrm/config/winrs @{MaxMemoryPerShellMB="1024"}
+        winrm set winrm/config/winrs '@{MaxMemoryPerShellMB="1024"}'
 
 To use the WINRM_HTTPS connection type, follow the steps below:
 
