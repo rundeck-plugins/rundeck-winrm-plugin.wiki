@@ -70,6 +70,8 @@ To use the WINRM_HTTPS connection type, follow the steps below:
 
         winrm create winrm/config/Listener?Address=*+Transport=HTTPS @{Hostname="HOSTNAME"; CertificateThumbprint="THUMBPRINT"}
 
+ If you get an access denied, you are probably hitting this issue http://www.symantec.com/business/support/index?page=content&id=TECH200047
+
 Full config after these steps, as produced by `winrm g winrm/config`:
 
     C:\Users\Administrator>winrm g winrm/config
