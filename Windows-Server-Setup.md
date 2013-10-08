@@ -42,6 +42,8 @@ To use the WINRM_HTTPS connection type, follow the steps below:
 
     (nb: Got an error, but the certificate is shown when searched for. perhaps due to IIS not installed?)
 
+    (lwt: If you get a "You must provide a value expression on the right-hand side of the" error in powershell, run the command in the MSDos command prompt app)
+
 2. Open a PowerShell window and enter the command below to find the thumbprint for the certificate for the remote host:
 
         PS C:\Windows\system32> Get-childItem cert:\LocalMachine\Root\ | Select-String -pattern HOSTNAME
