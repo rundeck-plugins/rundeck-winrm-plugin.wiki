@@ -135,12 +135,12 @@ Full config after these steps, as produced by `winrm g winrm/config`:
 
 # Notes on Domain Windows Systems
 
-1. Need to create a local, non-domain account.  Say "rundeck"
+1. Need to create a local, non-domain account, named something like "rundeck".  The overthere library doesn't support using domain accounts.
 
 2. As administrator, run
 
-    reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f
+    `reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f`
 
 3. Reboot the machine
 
-4. Rerun "winrm quickconfig".  For some reason, even if you do the config the long way, a quickconfig is needed to clean something up.
+4. Rerun `winrm quickconfig`.  For some reason, even if you do the config the long way, a quickconfig is needed to clean something up.
