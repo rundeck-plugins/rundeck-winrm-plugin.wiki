@@ -141,4 +141,6 @@ Full config after these steps, as produced by `winrm g winrm/config`:
 
     reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f
 
-3. Rerun "winrm quickconfig".  For some reason, even if you do the config the long way, a quickconfig is needed to clean something up.
+3. Reboot the machine
+
+4. Rerun "winrm quickconfig".  For some reason, even if you do the config the long way, a quickconfig is needed to clean something up.
