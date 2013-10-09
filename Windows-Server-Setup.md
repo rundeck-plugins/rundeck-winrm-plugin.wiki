@@ -127,6 +127,20 @@ Full config after these steps, as produced by `winrm g winrm/config`:
             MaxMemoryPerShellMB = 1024
             MaxShellsPerUser = 5
 
+Check out the services running with 
+
+    PS C:\Windows\system32> winrm enumerate winrm/config/listener
+    Listener
+        Address = *
+        Transport = HTTPS
+        Port = 5986
+        Hostname = rundeck.rundeck.org
+        Enabled = true
+        URLPrefix = wsman
+        CertificateThumbprint = xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+        ListeningOn = 10.1.2.3, 127.0.0.1
+
+
 ##  windows system config
 
 3. Setup user accounts.  Add any users needed, add them to the Administrator group, configure passwords.
