@@ -133,4 +133,12 @@ Full config after these steps, as produced by `winrm g winrm/config`:
 
 4. Open firewall.  If you used `winrm qc -transport:https` then it should open the firewall for you.  Otherwise, go to Server Manager, and add a new rule to allow TCP access on port 5986.
 
-  
+# Notes on Domain Windows Systems
+
+1. Need to create a local, non-domain account.  Say "rundeck"
+
+2. As administrator, run
+
+    reg add HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System /v LocalAccountTokenFilterPolicy /t REG_DWORD /d 1 /f
+
+3. Rerun "winrm quickconfig".  For some reason, even if you do the config the long way, a quickconfig is needed to clean something up.
