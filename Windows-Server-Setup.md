@@ -14,7 +14,7 @@ this command will set up an HTTPS listener for winrm connections.
 
 todo: need to allowunencrypted, auth basic, etc?
 
-## winrm longer config
+## winrm longer config(Most of the time this is needed to config remote windows host)
 
 1. On the remote host, as the Administrator user, open a PowerShell ISE as Administrator and follow the steps below.
 2. Configure WinRM to allow basic authentication:
